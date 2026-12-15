@@ -1,4 +1,12 @@
-# Byte-compiled / optimized / DLL files
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
@@ -221,3 +229,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.env
