@@ -107,3 +107,18 @@ For your existing GitHub repository, review these files and merge changes in a n
 - CPU-based processing can take significant time.
 - AI-generated classifications require human review.
 - Online deployment and production security hardening are pending.
+## Deployment Status
+
+- Frontend successfully deployed on Vercel.
+- Temporary backend connected through Cloudflare Tunnel.
+- Online registration and dashboard tested successfully.
+- Audio upload and transcription verified.
+- Meeting summaries and action items generated.
+- PDF export tested successfully.
+- Permanent backend hosting is pending.
+- Online speaker diarization and Ollama integration are pending.
+
+Live Demo:
+https://meetwise-deployment.vercel.app
+
+The demo backend requires the local computer and tunnel to remain running.
