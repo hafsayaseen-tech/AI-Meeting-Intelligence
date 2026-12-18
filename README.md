@@ -89,3 +89,21 @@ This is a local-development project, not already deployed. For staging, provisio
 - docs — architecture, evaluation, deployment plan and learning checklist
 
 For your existing GitHub repository, review these files and merge changes in a new branch. Do not overwrite your existing work or commit credentials. This is a standalone package because your local GitHub repo was not available here.
+## Implementation Status
+
+- React and FastAPI integration completed.
+- JWT authentication implemented.
+- PostgreSQL database connected and verified.
+- Whisper audio transcription implemented.
+- Pyannote speaker diarization integrated.
+- Ollama Qwen 2.5:3B integrated for evidence extraction.
+- Meeting summaries, decisions, action items and risks implemented.
+- PDF report export implemented.
+- Transcription settings optimized.
+- All 3 automated test cases passed.
+
+## Current Limitations
+
+- CPU-based processing can take significant time.
+- AI-generated classifications require human review.
+- Online deployment and production security hardening are pending.
