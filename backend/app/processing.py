@@ -1,3 +1,27 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 import os, json, uuid, threading, subprocess
 from .db import db
 from .intelligence import extract
@@ -11,7 +35,7 @@ def transcribe(path):
     if MODEL is None:
         device=os.getenv("WHISPER_DEVICE","cpu")
         MODEL=WhisperModel(os.getenv("WHISPER_MODEL","base"),device=device,compute_type="int8" if device=="cpu" else "float16")
-    output,info=MODEL.transcribe(path,beam_size=5,vad_filter=True)
+    output,info=MODEL.transcribe(path,beam_size=3,vad_filter=True)
     segments=[{"id":uid(),"start_time":float(x.start),"end_time":float(x.end),"text":x.text.strip(),"speaker":"Unknown speaker"} for x in output if x.text.strip()]
     note=""
     token=os.getenv("HF_TOKEN","")

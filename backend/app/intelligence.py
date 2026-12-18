@@ -74,7 +74,7 @@ def validate(raw, segments):
             value["evidence"] = evidence
 
             if group == "actions":
-                value["owner"] = "Unspecified"
+                value["owner"] = seg["speaker"] if re.search(r"\b(i will|i'll)\b", evidence, re.I) else "Unspecified"
                 value["deadline"] = "Unspecified"
 
             result[group].append(value)
